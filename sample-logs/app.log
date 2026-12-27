@@ -1,0 +1,9 @@
+2026-12-25 12:00:00 INFO Application started
+2026-12-25 12:01:00 ERROR Database connection failed
+2026-12-25 12:02:00 WARNING Retry attempt 1
+2026-12-25 12:03:00 INFO Database connection restored
+2026-12-25 14:53:06 ERROR Payment gateway timeout
+2026-12-25 14:53:06 INFO Payment service recovered
+2026-12-25 16:08:16 ERROR Payment gateway timeout - transaction_id=TXN999 - service=payment-api
+2026-12-26 13:55:00 ERROR Payment gateway timeout - transaction_id=TXN1001 - service=payment-api
+2026-12-26 14:10:06 ERROR Payment gateway timeout - transaction_id=TXN-FAIL-001 - service=payment-api

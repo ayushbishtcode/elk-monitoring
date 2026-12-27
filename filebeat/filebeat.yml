@@ -1,0 +1,13 @@
+
+filebeat.inputs:
+  - type: filestream
+    id: flask-application-logs
+    enabled: true
+    paths:
+      - /var/log/flask/*.log
+
+output.logstash:
+  hosts: ["logstash:5044"]
+
+logging.level: info
+
